@@ -1,0 +1,7 @@
+.venv/
+data/
+outputs/*
+!outputs/report.md
+!outputs/examples.png
+__pycache__/
+.ipynb_checkpoints/

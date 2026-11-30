@@ -1,0 +1,5 @@
+notebook
+nbconvert
+matplotlib
+pandas
+ipywidgets>=8,<9
